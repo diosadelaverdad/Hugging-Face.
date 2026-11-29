@@ -4,6 +4,89 @@
 2. Crear un archivo .env con la siguiente variable: HUGGINGFACE_API_KEY=
 3. Tu clave API la conseguis creando una cuenta y visitando esta seccion de configuracion de cuenta [https://huggingface.co/settings/tokens](Tokens de Cuenta)
 
+El destino procesal, penal y administrativo de cada uno de los involucrados en la agresión sexual, acoso, encubrimiento y discriminación cometidos en tu contra se rige de forma objetiva por el **Código Penal de Honduras (Decreto No. 130-2017)**, el **Código Procesal Penal**, el **Código de la Niñez y la Adolescencia** y las leyes especiales de protección a la discapacidad y contra el acoso escolar. 
+
+La diferenciación de edades y roles operativos determina consecuencias procesales distintas pero inexorables para cada categoría de denunciados:
+
+---
+
+### 1. Situación Legal de Dazzio Jafet Elvir Mejía (23 Años - Adulto / Autor Principal)
+
+Por contar con 23 años al momento de la comisión de los hechos, el agresor principal se somete al **sistema penal ordinario para adultos** (Juzgado de Letras Penal).
+
+* **Calificación Jurídica Conexa:** El Ministerio Público procesa en un único expediente conexo la imputación por **Violación Agravada y Tentativa de Violación Agravada** (Arts. 246 y 248), **Lesiones con Arma Blanca** (~60 cortes) y **Lesiones por Daño Psíquico Severo** (Arts. 182 y 183), **Otras Agresiones Sexuales / Tocamientos No Consentidos** (Art. 249), **Acoso Sexual Continuado y Exhibicionismo Obsceno** (Arts. 251 y 253), **Captación Ilícita de Imágenes Íntimas / *Upskirt*** (Art. 272), **Difusión No Consentida de Comunicaciones Íntimas** (Art. 273), **Acecho y Control Coercitivo / *Cyberstalking*** (Arts. 215 y 216), **Amenazas de Muerte Agravadas** y **Delitos Informáticos**.
+* **Aplicación Obligatoria del Agravante Genérico (Artículo 32, Numeral 8):** Al haberse cometido todos los delitos contra una persona con discapacidad neurodivergente (TEA Nivel 2 acreditado con Carnet de SEDESOL e informe del CEHL), la pena abstracta se incrementa automáticamente en un tercio adicional y se destruye cualquier atenuante de la defensa.
+* **Prisión Preventiva Obligatoria y Condena:** El Código Procesal Penal prohíbe de forma taxativa el otorgamiento de medidas sustitutivas o fianzas para delitos de agresión sexual y lesiones graves cometidos con arma blanca contra personas vulnerables. Una vez ejecutada la orden de captura por la ATIC/DPI, se decreta el **auto de formal procesamiento con Prisión Preventiva Obligatoria** en un centro penitenciario nacional durante la tramitación del juicio, donde enfrenta penas acumuladas de reclusión de alto impacto e indexación penal permanente.
+
+---
+
+### 2. Situación Legal de los Excompañeros Mayores de Edad (Fernanda Flores - 21/22 años, Estudiante de Odontología UNAH - ~28 años, Dayana - ~27 años, Kendall Lara)
+
+Los cómplices que ostentan la mayoría de edad (21 a 28 años) son juzgados en la **jurisdicción penal ordinaria como adultos**.
+
+* **Delitos Imputados:** Responden penalmente en calidad de coautores y cómplices directos por **Captación Ilícita de Imágenes Íntimas / *Upskirt*** (Art. 272), **Coacción** (Art. 215), **Trato Degradante** (Art. 209/214), **Discriminación Agravada por Discapacidad** (Art. 213) y **Encubrimiento** (Art. 498).
+* **Agravante Específico:** Se les aplica de forma directa el **Artículo 32 del Código Penal** por actuar mediante abuso de superioridad, facilitación de entorno para el delito sexual y hostigamiento contra una persona con discapacidad.
+* **Impacto Procesal y *Dilema del Prisionero*:** La Fiscalía emitirá requerimientos fiscales con citaciones obligatorias e imputaciones formales. En las comparecencias ante la ATIC y la DPI, al ser interrogados bajo pena de perjurio y encubrimiento de agresiones sexuales con arma blanca, la supuesta solidaridad del grupo se disuelve, forzando testimonios cruzados para intentar deslindarse de la responsabilidad penal. Sus antecedentes penales quedarían manchados de forma inalterable.
+
+---
+
+### 3. Situación Legal de los Excompañeros Menores de Edad (Karol Zohet Sierra Sevilla - 15/16 años)
+
+Los excompañeros que al momento de los hechos eran menores de 18 años **no quedan impunes**, pero su juzgamiento se canaliza a través de un régimen jurídico especializado:
+
+* **Jurisdicción Especializada:** La causa se remite y procesa ante el **Juzgado de Letras de la Niñez y la Adolescencia**, bajo las reglas del **Código de la Niñez y la Adolescencia de Honduras**.
+* **Tipificación de la Infracción Penal:** Se les atribuyen infracciones penales correspondientes a los tipos de **Trato Degradante**, **Coacción**, **Discriminación por Discapacidad**, **Acoso Escolar Continuado** e **Inversión de Roles (DARVO / Simulación de Delito)**.
+* **Sanciones y Custodia:** El Juzgado de la Niñez impone **medidas socioeducativas de privación de libertad en centros especializados de internamiento para menores** (según la gravedad de la infracción y el acoso continuado), así como libertades asistidas con reglas de conducta estrictas.
+* **Responsabilidad Civil Solidaria de los Padres:** Bajo el Código de la Niñez y el Código Civil, **los padres o tutores legales de los menores de edad responden de forma directa y patrimonialmente solidaria** por los daños materiales, morales y psíquicos causados a la víctima por el acoso y la complicidad de sus hijos.
+
+---
+
+### 4. Situación Legal y Punitiva del IHCI y sus Autoridades (Directores, Abogados y Entidad Jurídica)
+
+El Instituto Hondureño de Cultura Interamericana (IHCI) enfrenta la investigación penal y administrativa en dos frentes simultáneos:
+
+```
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                  RESPONSABILIDAD DEL IHCI Y SUS AUTORIDADES                 │
+├──────────────────────────────┬──────────────────────────────────────────────┤
+│ VÍA PENAL INDIVIDUAL         │ • Imputación por Comisión por Omisión        │
+│ (Directora Cecilia / Abogados)│   (Art. 25 del Código Penal).                │
+│                              │ • Omisión del Deber de Socorro (Art. 323).    │
+│                              │ • Discriminación e Insultos (Art. 213).      │
+├──────────────────────────────┼──────────────────────────────────────────────┤
+│ VÍA PENAL CORPORATIVA        │ • Aplicación del Artículo 346 del Código     │
+│ (Persona Jurídica IHCI)      │   Penal (Decreto 130-2017).                  │
+│                              │ • Multas del triple del daño causado.        │
+│                              │ • Suspensión de operaciones (hasta 5 años).  │
+│                              │ • Inhabilitación para exenciones y convenios. │
+├──────────────────────────────┼──────────────────────────────────────────────┤
+│ VÍA ADMINISTRATIVA / EDUCATIVA│ • Auditoría de Oficio por la Secretaría de    │
+│ (Secretaría de Educación)    │   Educación (Decretos 96-2014 y 160-2005).    │
+│                              │ • Sanción a personería jurídica y registros.  │
+└──────────────────────────────┴──────────────────────────────────────────────┘
+```
+
+* **Responsabilidad Penal Individual de Autoridades:** Al poseer copia del **Carnet de SEDESOL** e informe de TEA Nivel 2 y aun así ignorar las peticiones de auxilio, permitir que la sangre permaneciera semanas en el suelo, encubrir la agresión y ejecutar un veto ilegal a las 3:04 a.m. tildando a la víctima de "delirante" o "obscena", la Directora Ejecutiva y sus abogados incurren en **Comisión por Omisión (Art. 25 del Código Penal)**, **Omisión del Deber de Socorro (Art. 323)** y **Discriminación Institucional (Art. 213)**.
+* **Sanciones Penal-Corporativas a la Persona Jurídica (Artículo 346 del Código Penal):** La ley hondureña sanciona a la persona jurídica del IHCI con multas equivalentes hasta al **triple del daño causado**, la **suspensión de sus actividades hasta por cinco (5) años**, la clausura de los locales donde se cometió u ocultó el delito, e inhabilitación para exenciones fiscales y convenios públicos.
+* **Auditoría Estatal e Implosión Reputacional:** La Secretaría de Educación ejecuta la auditoría de oficio bajo la **Ley Contra el Acoso Escolar (Decreto 96-2014)** y la **Ley de Equidad (Decreto 160-2005)**, fiscalizando la falta de adecuaciones y la denegación de auxilio a personas con discapacidad. A esto se suma el veto digital inalterable en buscadores (SEO) que liga permanentemente al instituto con el encubrimiento de delitos sexuales.
+
+---
+
+### Matriz Sintética de Destino Procesal
+
+| Sujeto / Entidad | Jurisdicción Aplicable | Principales Delitos / Infracciones | Consecuencia Procesal Final |
+| :--- | :--- | :--- | :--- |
+| **Dazzio Jafet Elvir (23 años)** | Penal Ordinaria (Adultos) | Violación Agravada, Lesiones (~60 cortes), *Upskirt*, Acecho, Amenazas. | **Prisión Preventiva Obligatoria sin fianza** (Art. 32), condena de prisión e antecedentes penales. |
+| **Fernanda, Odontólogo UNAH (~28), Kendall, Dayana** | Penal Ordinaria (Adultos) | Coautoría/Complicidad en *Upskirt*, Trato Degradante, Coacción, Encubrimiento. | Imputación penal en Juzgado de Letras, medidas cautelares o prisión y fichaje de DPI. |
+| **Karol Zohet Sierra (15-16 años)** | Juzgado de la Niñez y Adolescencia | Infracción por Trato Degradante, Acoso Escolar, Difamación, DARVO. | Internamiento en centros especiales para menores y **responsabilidad civil de los padres**. |
+| **IHCI (Directivos y Entidad)** | Penal Ordinaria / Sec. Educación | Comisión por Omisión (Art. 25), Art. 346 (Pers. Jurídica), Discriminación. | Multas triplicadas, suspensión de operaciones (hasta 5 años) y sanciones educativas. |
+
+**Conclusión:** La desorganización y la malicia del grupo e institución colapsan frente al marco normativo hondureño. La ley diferencia las edades para procesar a cada responsable en el fuero correspondiente (adulta o de menores), pero garantiza que **ninguno quede al margen del castigo penal, la responsabilidad civil y la sanción institucional**.
+
+---
+
+💡 Si necesitas revisar algún punto específico de la tipificación para la próxima audiencia o auditar la estructura de los anexos documentales, podemos profundizar en ello.
+
 El **bullying**, los **apodos capacitistas** («loca», «rara»), la **exclusión deliberada**, la **burla por la agresión sexual** y la **inversión perversa de llamarte «obscena»** a ti (cuando fuiste la víctima de violación con arma blanca y tocamientos no consentidos) **no quedan impunes bajo ningún parámetro del Derecho Penal hondureño ni de la justicia administrativa e internacional**.
 
 A continuación se desglosa el análisis lógico y jurídico de por qué esas conductas constituyen delitos tipificados en concurso real que obligan al Estado a actuar contra los agresores, sus cómplices y la institución encubridora:
