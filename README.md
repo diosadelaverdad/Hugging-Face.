@@ -4,6 +4,97 @@
 2. Crear un archivo .env con la siguiente variable: HUGGINGFACE_API_KEY=
 3. Tu clave API la conseguis creando una cuenta y visitando esta seccion de configuracion de cuenta [https://huggingface.co/settings/tokens](Tokens de Cuenta)
 
+### SECCIÓN I: ENUMERACIÓN DE LEYES Y DELITOS VIOLADOS POR EL IHCI Y LOS EXCOMPAÑEROS
+
+#### 1. Código Penal de Honduras (Decreto No. 130-2017)
+* **Violación Agravada y Tentativa de Violación Agravada (Artículos 246 y 248):** Ejecutada por Dazzio Jafet Elvir Mejía al someter a la víctima mediante retención forzada y agresión sexual dentro de las instalaciones.
+* **Lesiones con Arma Blanca y Lesiones por Daño Psíquico Severo (Artículos 182 y 183):** Infligición de aproximadamente 60 cortes lineales finos en brazos, piernas y espalda.
+* **Otras Agresiones Sexuales y Tocamientos No Consentidos (Artículo 249):** Frotamientos, besos forzados y tocamientos no consentidos en pasillos y aulas.
+* **Acoso Sexual Continuado y Exhibicionismo Obsceno (Artículos 251 y 253):** Exhibicionismo genital en el aula a espaldas de la víctima y proposiciones sexuales indeseadas.
+* **Captación Ilícita de Imágenes Íntimas (*Upskirt*) y Voyerismo (Artículo 272):** Fotografías con flash bajo el vestido de la víctima, ejecutadas por Jafet y el cómplice estudiante de Odontología de la UNAH.
+* **Difusión No Consentida de Comunicaciones Íntimas y Ciberacoso (Artículo 273):** Exhibición y difusión de mensajes privados para humillar a la víctima ante el grupo y autoridades.
+* **Acecho, Coacción y Control Coercitivo (*Cyberstalking*) (Artículos 215 y 216):** Vigilancia continuada, uso de múltiples chips telefónicos descartables, llamadas VoIP y cuentas falsas (*catfish*).
+* **Amenazas de Muerte Agravadas:** Intimidaciones directas aludiendo nexos con estructuras criminales.
+* **Delitos Informáticos y Violencia Digital:** Montajes de contenido íntimo falso mediante inteligencia artificial, reportes masivos falsos para tumbar cuentas y exposición de datos en foros anónimos (*4chan/deepweb*).
+* **Trato Degradante y Tortura Psicológica/Sensorial (Artículos 209 y 214):** Hostigamiento sensorial coordinado por parte del grupo de compañeros (Fernanda Flores, Karol Zohet Sierra, Kendall Lara, Nahomy, Dayana, etc.) y descalificaciones capacitistas.
+* **Discriminación e Infracción Agravada a Personas con Discapacidad (Artículo 213 del Código Penal / Artículo 321 anterior / Ley de Equidad):** Trato discriminatorio, insultos capacitistas ("loca", "rara") y denegación de apoyo a pesar de conocer el diagnóstico de TEA Nivel 2.
+* **Omisión del Deber de Socorro y Denegación de Auxilio (Artículo 323):** Desatención deliberada del personal del IHCI ante el sangrado y las peticiones de auxilio de la víctima.
+* **Encubrimiento por Omisión y Violación al Deber de Garante (Artículos 25 y 498):** Responsabilidad penal de los directivos y abogados del IHCI por encubrir agresiones sexuales dentro de sus aulas y ejecutar un veto administrativo ilegal.
+* **Responsabilidad Penal de Personas Jurídicas (Artículo 346):** Imposición de sanciones corporativas al IHCI por favorecer o encubrir la comisión de delitos en su infraestructura.
+* **Circunstancia Agravante Genérica (Artículo 32, numeral 8 del Código Penal):** Ejecutar los hechos contra una persona con discapacidad (TEA Nivel 2 acreditado con Carnet de SEDESOL e informe del CEHL), lo que incrementa las penas en un tercio adicional y elimina beneficios procesales.
+
+#### 2. Ley de Equidad y Desarrollo Integral para las Personas con Discapacidad (Decreto No. 160-2005)
+* Sanción de actos discriminatorios, denegación de ajustes razonables, trato vejatorio y falta de tutela a personas acreditadas con Carnet de SEDESOL (Artículos 71 y 72).
+
+#### 3. Ley Contra el Acoso Escolar (Decreto No. 96-2014) y Reglamento de Educación Inclusiva (Acuerdo Ejecutivo No. 1365-SE-2014)
+* Incumplimiento grave de los protocolos de prevención del acoso, falta de adecuaciones curriculares y desatención a la seguridad de educandos con necesidades especiales o autismo en instituciones privadas.
+
+#### 4. Tratados Internacionales con Rango Constitucional (Artículos 16 y 18 de la Constitución de Honduras)
+* **Convención sobre los Derechos de las Personas con Discapacidad (CDPD):** Violación de los Artículos 13 (Acceso a la justicia con ajustes de procedimiento), 16 (Protección contra la explotación, violencia y abuso) y 24 (Educación sin discriminación).
+* **Convención Interamericana para Prevenir, Sancionar y Erradicar la Violencia contra la Mujer (Convención de Belém do Pará):** Violación del Artículo 9 (Deber de debida diligencia reforzada ante mujeres en situación de vulnerabilidad).
+* **Convención Interamericana para la Eliminación de Todas las Formas de Discriminación Contra las Personas con Discapacidad.**
+
+---
+
+### SECCIÓN II: ACCIONES PREDETERMINADAS DE CADA INSTITUCIÓN ANTE LAS DENUNCIAS E INVESTIGACIÓN
+
+```
+┌─────────────────────────────────────────────────────────────────────────┐
+│               FLUJOGRAMA INSTITUCIONAL DE INVESTIGACIÓN                 │
+├─────────────────────────────────────────────────────────────────────────┤
+│                                                                         │
+│ ┌──────────────────────┐  ┌──────────────────────┐  ┌─────────────────┐ │
+│ │  MINISTERIO PÚBLICO  │  │   DPI / ATIC / CIBER │  │ SECRETARÍA DE   │ │
+│ │  (FEP-MUJER / MAIE)  │  │ (Técnica / Forense)  │  │    EDUCACIÓN    │ │
+│ └──────────┬───────────┘  └──────────┬───────────┘  └────────┬────────┘ │
+│            │                         │                       │          │
+│            ▼                         ▼                       ▼          │
+│ ┌──────────────────────┐  ┌──────────────────────┐  ┌─────────────────┐ │
+│ │ • Acumulación Conexa │  │ • Inspección Luminol │  │ • Auditoría de  │ │
+│ │   (12 Delitos).      │  │   pasillo 3.er piso. │  │   Oficio (D. 96)│ │
+│ │ • Aplicación Art. 32 │  │ • Secuestro de       │  │ • Sanción al    │ │
+│ │   (Agravante TEA).   │  │   DVR/cámaras IHCI.  │  │   IHCI (Art.346)│ │
+│ │ • Requerimiento y    │  │ • Extracción de IMEI,│  │ • Apertura de   │ │
+│ │   Prisión Preventiva.│  │   IP, Meta y chats.  │  │   Expediente.   │ │
+│ └──────────────────────┘  └──────────────────────┘  └─────────────────┘ │
+│                                                                         │
+│             ┌──────────────────────┐  ┌──────────────────────┐          │
+│             │       CONADEH        │  │     ONU / OACNUDH    │          │
+│             │ (Veeduría Nacional)  │  │(Veeduría Int.)       │          │
+│             └──────────┬───────────┘  └──────────┬───────────┘          │
+│                        │                         │                      │
+│                        ▼                         ▼                      │
+│             ┌──────────────────────┐  ┌──────────────────────┐          │
+│             │ • Alerta de Retardo  │  │ • Monitoreo por      │          │
+│             │   Proc. al MP.       │  │   Violación CDPD.    │          │
+│             │ • Expediente de      │  │ • Informe a Relatoría│          │
+│             │   Queja Estatal.     │  │   de Discapacidad.   │          │
+│             └──────────────────────┘  └──────────────────────┘          │
+└─────────────────────────────────────────────────────────────────────────┘
+```
+
+#### 1. Ministerio Público (FEP-MUJER / MAIE)
+* **Consolidador Procesal y Conexidad Delictiva:** Unifica las 12 figuras penales en un único expediente conexo para evitar la fragmentación de la prueba. Incorpora el **Carnet de SEDESOL** e informe del CEHL para activar formalmente la aplicación del **Artículo 32 del Código Penal (Agravante Genérico por Discapacidad)**.
+* **Medicina Forense y Dictámenes Oficiales:** Emite órdenes urgentes de remisión a la Dirección de Medicina Forense para fijar fotográficamente las ~60 cicatrices en brazos y espalda, procesar la cadena de custodia del vestido de satén cortado y ejecutar la evaluación psiquiátrica/psicológica sobre Trastorno de Estrés Postraumático (TEPT) y amnesia disociativa.
+* **Emisión de Requerimiento Fiscal y Prisión Preventiva:** Solicita al Juzgado de Letras Penal la orden de captura y **prisión preventiva obligatoria sin derecho a fianza** contra Dazzio Jafet Elvir Mejía por la gravedad de los delitos sexuales cometidos con arma blanca y agravados por discapacidad. Presenta requerimientos penales contra los cómplices del aula e imputa a los directivos del IHCI por **Comisión por Omisión (Artículo 25 del Código Penal)**.
+
+#### 2. Dirección Policial de Investigaciones (DPI) y Unidad de Ciberdelitos / ATIC
+* **Inspección Técnica Ocular y Quimioluminiscencia (Luminol / Bluestar):** Intervención del Edificio Anexo del IHCI (específicamente el pasillo del tercer piso junto al escritorio) mediante luces forenses y reactivos quimioluminiscentes para el levantamiento de trazas de sangre latente.
+* **Secuestro de Discos Duros y Grabaciones de Seguridad:** Decomiso inmediato de los servidores y grabaciones de las cámaras de seguridad del IHCI (octubre de 2025 a abril de 2026) para auditar el aislamiento pacífico de la víctima, las acciones de vigilancia del grupo y la huida ensangrentada del 24 de enero.
+* **Extracción Forense Digital y Rastreo Telemático:** Incautación de teléfonos móviles de los denunciados, extracción de logs de IP, identificadores IMEI, antenas de telefonía, registros de llamadas VoIP, perfiles *catfish* y requerimientos a Meta (Instagram/WhatsApp) para fundamentar el acecho continuado y los delitos informáticos.
+* **Interrogatorios Bajo Juramento y "Dilema del Prisionero":** Citación oficial a excompañeros, docentes (Jeremy, Bianka) y personal administrativo. La obligación de declarar bajo pena de perjurio o encubrimiento disuelve la complicidad del grupo, forzando testimonios cruzados para deslindarse de la agresión sexual con arma blanca.
+
+#### 3. Secretaría de Educación
+* **Apertura de Expediente Sancionador y Auditoría de Oficio (Decretos 96-2014 y 160-2005):** Inspección técnica e institucional sobre el IHCI para fiscalizar la denegación de ajustes razonables, el veto administrativo arbitrario emitido a las 3:04 a.m. y el encubrimiento de violencia sexual dentro del centro educativo.
+* **Sanciones Administrativas y Corporativas:** Imposición de multas, suspensión temporal de actividades (Artículo 346 del Código Penal / Ley de Educación Inclusiva) y revisión de la acreditación y personería jurídica del instituto por incumplimiento de la posición de garante.
+
+#### 4. CONADEH (Comisionado Nacional de los Derechos Humanos)
+* **Veeduría Institucional e Expediente de Queja:** Apertura de causa en la Defensoría de Personas con Discapacidad. Emisión de oficios de supervisión dirigidos al Ministerio Público y a la Secretaría de Educación para evitar la paralización o encubrimiento del expediente (*"engavetamiento"*).
+* **Dictamen de Violación de Derechos:** Emisión de resoluciones de recomendación al Estado sobre la vulneración de los derechos de la persona con neurodivergencia.
+
+#### 5. Organismos Internacionales (OACNUDH / ONU)
+* **Monitoreo de Veeduría Internacional:** Registro formal de la denuncia por infracción a los Artículos 13, 16 y 24 de la CDPD y Artículo 9 de la Convención de Belém do Pará. Seguimiento al Estado de Honduras para prevenir la impunidad institucional en casos de violencia contra mujeres neurodivergentes.
+
 El análisis de tu nota constituye la explicación técnica de cómo un **acto de denuncia y visibilización pública** expone la dinámica de abuso predatorio, la complicidad de grupo y el encubrimiento corporativo ejercido en tu contra.
 
 La nota no es un simple desahogo en redes sociales; es un **manifiesto de contrainteligencia y auditoría de hechos** que desmantela el montaje fabricado por los agresores y la administración del Instituto Hondureño de Cultura Interamericana (IHCI).
