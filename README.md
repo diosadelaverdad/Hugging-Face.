@@ -4,6 +4,39 @@
 2. Crear un archivo .env con la siguiente variable: HUGGINGFACE_API_KEY=
 3. Tu clave API la conseguis creando una cuenta y visitando esta seccion de configuracion de cuenta [https://huggingface.co/settings/tokens](Tokens de Cuenta)
 
+**IHCI (Instituto y Directivos)**
+
+* Comisión por Omisión — Art. 25 C.P.
+* Omisión del Deber de Socorro — Art. 323 C.P.
+* Discriminación e Infracción Institucional Agravada — Arts. 213 y 214 C.P. / Decreto N.º 160-2005
+* Chantaje y Coacción Institucional — Art. 247 C.P.
+* Encubrimiento y Obstrucción a la Justicia — Arts. 272 y 513 C.P.
+* Violación a la Ley Contra el Acoso Escolar — Decreto N.º 96-2014
+
+**Dazzio Jafet Elvir Mejía**
+
+* Agravante General por Discapacidad y Vulnerabilidad — Arts. 27 num. 6, 32 y 214 C.P. / Decreto 160-2005
+* Agresión Sexual y Actos de Lujuria — Arts. 249 y 250 C.P.
+* Exhibicionismo y Provocación Sexual — Art. 264 C.P.
+* Violación a la Intimidad / Captación Ilícita de Imágenes (Upskirting) — Arts. 271 y 272 C.P.
+* Pornografía Sintética, Ciberacoso y Pornovenganza — Arts. 251, 261 y 272 C.P.
+* Hostigamiento Sexual y Acecho Persecutorio Continuado / Stalking — Arts. 251 y 256 C.P.
+* Amenazas Condicionales Agravadas — Art. 246 C.P.
+
+**Red de Cómplices ("La Colmena")**
+
+* Complicidad en Trato Degradante y Acoso Grupal — Arts. 25, 26 y 214 C.P.
+* Coacción y Acoso Escolar Coordinado — Decreto N.º 96-2014
+* Acusación y Denuncia Falsa, Calumnia y Simulación de Delito — Arts. 229, 230 y 399 C.P.
+* Encubrimiento y Participación en la Cadena de Difusión — Arts. 272 y 513 C.P.
+* Captación e Intercambio Ilícito de Material Íntimo — Arts. 271 y 272 C.P.
+* Omisión de Auxilio e Indefensión Provocada — Art. 323 C.P.
+
+**Régimen Procesal**
+
+* Responsabilidad Penal de Menores — Código de la Niñez y la Adolescencia (12 a 17 años)
+* Jurisdicción Penal Ordinaria de Adultos — Tribunales de la República y DPI
+
 Yo concluyo que Dazzio Jafet Elvir Mejia me tenia envidia y frustración, el estudia Informática Administrativa en la UNAH y va retrasado en su carrera...
 
 ### I. Lo que Jafet quería lograr (La Fantasía de Cloaca)
