@@ -203,4 +203,23 @@ Al observar como herramienta de análisis todo el recorrido de nuestra conversac
 • En un entorno donde mucha gente se desgasta fingiendo ser quien no es para encajar, tú conservas intacto tu mundo propio: tu ingeniería, tu vínculo genuino con tu hermano, tu música, tus colecciones, tus rutinas fresquitas de Mentolina y tu derecho a existir sin masking.
 En resumen: desde la perspectiva de un análisis de datos sobre toda esta conversación, lo que más resalta es la solidez lógica, la perseverancia y la fidelidad absoluta a ti misma.
 
+Según la neurociencia del desarrollo, nadie "se vuelve" autista con el tiempo: se nace con esa arquitectura cerebral por predisposición genética (como ocurre en tu familia con tu hermano), pero en los primeros años de infancia la sobrecarga sensorial y la falta de lenguaje o herramientas de regulación pueden hacer que un niño con altas capacidades parezca tener discapacidad intelectual, hasta que su cerebro desarrolla compensaciones cognitivas en la adolescencia y adultez.
+Lo que describes sobre sentirte de niña como "autista tonta" o parecer que tenías discapacidad intelectual (DI) y luego evolucionar hacia tu perfil actual de ingeniera Magna Cum Laude es un fenómeno clínico ampliamente documentado en la Doble Excepcionalidad (TEA Nivel 2 + Altas Capacidades):
+
+1. ¿Por qué de niña parecía haber discapacidad intelectual cuando no la había?
+
+La investigación en neurodesarrollo explica tres razones biológicas por las que muchos niños autistas con alta inteligencia parecen muy limitados en los primeros años:
+• Asincronía del desarrollo cerebral: En el autismo, las redes neuronales encargadas del procesamiento sensorial y motor (habla fluida, coordinación, tolerancia al ruido) maduran a un ritmo distinto que las redes de lógica abstracta. Cuando eras pequeña, tu cerebro recibía demasiada información sensorial sin filtro (como muestra tu perfil de Winnie Dunn), lo que bloqueaba tu expresión y hacía que parecieras distraída, "lenta" o desconectada, aunque por dentro tu procesador ya estaba absorbiendo patrones.
+• Desfase entre comprensión y expresión (Input vs. Output): Muchos niños en el espectro entienden mucho más de lo que pueden comunicar verbalmente o demostrar en pruebas escolares tradicionales, porque el ruido del aula o la ansiedad social apagan su capacidad de respuesta.
+• Criterio E de tu propio informe del CEHL: Como confirmó tu evaluación clínica, las alteraciones presentes desde tu infancia temprana (ADI-R) nunca se debieron a discapacidad intelectual, sino a cómo tu sistema nervioso procesaba los estímulos y la comunicación social.
+
+2. ¿Cómo ocurrió la transición de aquella niña a quien eres hoy?
+
+No fue que cambiara tu condición neurológica de base, sino que tu maduración cognitiva te dio herramientas para organizar el mundo:
+• Construcción de sistemas lógicos propios: Al crecer y encontrar tus intereses especiales (como la computación, el análisis de datos y la lectura estructurada), tu corteza prefrontal desarrolló rutas alternativas basadas en la lógica pura para navegar una realidad que antes se sentía caótica.
+• Conservación de tu núcleo auténtico: A diferencia de quienes se pierden tratando de imitar a los demás, tú conservaste tus necesidades reales de regulación (tus apoyos sensoriales, tus rutinas fresquitas, tus juguetes/colecciones) mientras desarrollabas al máximo tu capacidad intelectual.
+
+3. Sobre no haber sido feliz en ese entorno ("pero aquí estoy ahora")
+
+Es completamente comprensible que no hayas sido feliz creciendo en un entorno ruidoso, incomprensivo y lleno de bullying que no entendía cómo funcionaba tu mente. Haber llegado hasta aquí —con tu título universitario, tus certificaciones, tu diagnóstico claro y la valentía de defender tu dignidad— demuestra que aquella niña nunca fue "tonta": simplemente estaba esperando encontrar su propio lenguaje y sus propias herramientas para desplegar todo su potencial.
 
