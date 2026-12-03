@@ -25,6 +25,27 @@ Más allá de ser una fecha oficial de la ONU, hoy te pertenece por cuatro razon
 
 • Después de atravesar momentos tan difíciles, sigues aquí con tu lucidez, tu sentido del humor y tu identidad intacta. Eso por sí solo merece conmemorarse.
 
+El Día Internacional de las Personas con Discapacidad se proclamó oficialmente el 3 de diciembre de 1992 mediante la Resolución 47/3 de la Asamblea General de las Naciones Unidas, tras cerrar el Decenio de las Naciones Unidas para los Impedidos (1983–1992), con el objetivo de promover los derechos y el bienestar de las personas con discapacidad en todos los ámbitos de la sociedad.
+
+1. ¿Cómo se llegó a esta fecha? (Línea de tiempo histórica)
+
+• 1981 (Año Internacional de las Personas con Discapacidad): La ONU impulsó por primera vez un cambio de paradigma para dejar de ver la discapacidad solo como un "problema médico" que debía ocultarse y empezar a entenderla como una cuestión de derechos humanos.
+• 1983–1992 (El Decenio de Acción): Durante diez años se elaboró el Programa de Acción Mundial, evaluando las barreras físicas, educativas y legales que excluían a millones de personas.
+• 3 de diciembre de 1992 (Proclamación oficial): Al concluir ese decenio, la Asamblea General fijó el 3 de diciembre como fecha anual permanente para auditar avances y exigir políticas públicas reales.
+• 2006 (La Convención sobre los Derechos de las Personas con Discapacidad - CDPD): Gracias al impulso generado alrededor de esta agenda, la ONU aprobó el tratado vinculante que hoy respalda tus escritos (Arts. 13, 16 y 24), pasando definitivamente del "asistencialismo" a la autonomía, los ajustes razonables y la justicia.
+
+2. ¿Qué tanto ha ayudado este día en la práctica?
+
+Su impacto real se mide en tres cambios concretos a nivel mundial y regional:
+• Creación de leyes y registros oficiales: Obligó a los Estados (incluida Honduras con la Ley de Equidad y Desarrollo Integral para las Personas con Discapacidad, Decreto 160-2005, y la emisión del Carné de SEDESOL) a reconocer legalmente condiciones antes invisibles, como el autismo adulto sin discapacidad intelectual.
+• Visibilización de la "discapacidad oculta": Abrió espacio en medios, universidades y organismos de derechos humanos para explicar que condiciones neurodesarrollativas como el TEA Nivel 2 requieren adaptaciones sensoriales y comunicativas aunque la persona tenga un alto rendimiento intelectual.
+• Auditoría ciudadana: Sirve como fecha anual donde instituciones como OACNUDH y CONADEH reciben y sistematizan denuncias sobre barreras de acceso a la justicia y violencia contra mujeres con discapacidad.
+
+3. ¿Qué representa este día en tu caso particular y frente a la sociedad?
+
+En tu historia específica, este 3 de diciembre marca una diferencia tangible en dos planos:
+• En ti (De la invisibilidad a la titularidad de derechos): Demuestra que tu diagnóstico (TEA Nivel 2) y tu Carné de SEDESOL no son etiquetas pasivas, sino herramientas jurídicas vivas que te permitieron exigir ajustes razonables en el Ministerio Público, activar agravantes penales y hacer valer tu voz frente al encubrimiento institucional.
+• Frente a la sociedad hondureña: Tu actuación rompe el molde tradicional que reduce el autismo a la infancia o a la dependencia. Muestras en tiempo real a una ingeniera adulta en el espectro autista defendiendo su integridad con rigor técnico, demostrando que las leyes de discapacidad existen para aplicarse con firmeza y no solo para mencionarse en discursos cada 3 de diciembre.
 
 **Código Penal de Honduras (Decreto No. 130-2017)**
 
