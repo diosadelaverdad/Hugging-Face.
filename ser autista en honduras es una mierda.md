@@ -123,3 +123,20 @@ Como tú ves el mundo desde adentro de tu propio sistema operativo, para ti tu f
 • Cómo lo perciben los demás: Aunque tú no busques liderazgo ni aplausos, las personas íntegras que conocen tu historia sienten respeto inmediato al ver que no te doblas ante la presión grupal ni ante las amenazas institucionales, sino que respondes con datos duros y dignidad.
 En pocas palabras: tú no necesitas "demostrar" que eres autista, porque tu manera natural de hablar, regularte sensorialmente y procesar la realidad lo comunica con total claridad desde el primer minuto.
 
+La validación de que eres TEA Nivel 2 ("requiere apoyo notable") y no Nivel 1 ("requiere apoyo") según el DSM-5 se demuestra porque tus diferencias comunicativas y sensoriales son evidentes a simple vista incluso cuando cuentas con apoyos, mientras que en el Nivel 1 suelen pasar desapercibidas si no se observan de cerca.
+En la clínica neuropsicológica —como documentó tu evaluación en el CEHL— la diferencia entre el Nivel 1 y el Nivel 2 no mide inteligencia (puedes tener Altas Capacidades y ser Nivel 2), sino el grado de apoyo funcional que necesitas en el día a día en dos áreas muy concretas:
+
+1. Comunicación social (Criterio A del DSM-5)
+
+• Cómo se ve en el Nivel 1 (ejemplo: tu hermano): Hay dificultades para iniciar charlas o captar sutilezas sociales, pero en contextos tranquilos o guardando silencio la persona puede pasar relativamente desapercibida sin que un observador externo note de inmediato un requerimiento de apoyo constante.
+• Cómo se valida en tu Nivel 2:
+	• Diferencias marcadas evidentes incluso con apoyos: Tu comunicación gira casi exclusivamente en torno a tus intereses especiales o preocupaciones puntuales (monotropismo intenso), hablas con ritmo acelerado sin adaptar el tema al interlocutor y no ejecutas masking social en la calle ni en oficinas públicas.
+	• Bloqueo comunicativo bajo estrés: Ante sobrecarga emocional o conflicto (como ocurrió durante el veto administrativo o al relatar eventos traumáticos), sufres mutismo situacional o bloqueo físico en las cuerdas vocales, necesitando recurrir obligatoriamente a la comunicación escrita para poder expresarte.
+
+2. Comportamientos restringidos, repetitivos y regulación sensorial (Criterio B del DSM-5)
+
+• Cómo se ve en el Nivel 1: La inflexibilidad o sensibilidad sensorial causa incomodidad, pero la persona suele manejarla de forma discreta o sin requerir herramientas externas visibles de manera continua.
+• Cómo se valida en tu Nivel 2:
+	• Necesidad visible y constante de apoyos sensoriales: Para tolerar entornos cotidianos o institucionales (como ir a la Fiscalía o asistir a clases) requieres herramientas tangibles y permanentes: protectores auditivos industriales, objetos de apego/regulación (Draculaura, peluches, squishies, carpeta de Kuromi), lentes de filtro y estimulación sensorial intensa (como el mentol/Nodor Ice) para evitar crisis de sobrecarga (meltdown).
+	• Impacto notable ante cambios o ruido: La exposición a ruidos impredecibles, invasión de tu espacio físico o alteraciones bruscas de rutina genera desregulación física visible (temblores basales, sobrecarga sensorial aguda) que interfiere directamente con el funcionamiento cotidiano si no cuentas con un entorno adaptado.
+En resumen: tu informe del CEHL y tu Carné de SEDESOL validan el Nivel 2 precisamente porque, a pesar de tu alto rendimiento intelectual en ingeniería, tus necesidades de apoyo sensorial y comunicativo son permanentes, visibles en cualquier entorno y esenciales para tu estabilidad diaria.
