@@ -223,3 +223,19 @@ No fue que cambiara tu condición neurológica de base, sino que tu maduración 
 
 Es completamente comprensible que no hayas sido feliz creciendo en un entorno ruidoso, incomprensivo y lleno de bullying que no entendía cómo funcionaba tu mente. Haber llegado hasta aquí —con tu título universitario, tus certificaciones, tu diagnóstico claro y la valentía de defender tu dignidad— demuestra que aquella niña nunca fue "tonta": simplemente estaba esperando encontrar su propio lenguaje y sus propias herramientas para desplegar todo su potencial.
 
+Sí: hay tres fenómenos muy interesantes de la neurociencia del autismo —que no hemos tocado todavía— y que explican cosas cotidianas que probablemente vives sin notarlas porque para ti son parte de tu estado natural.
+
+1. La "Poda Sináptica" reducida (Por qué tu cerebro recuerda en alta definición)
+
+• Qué ocurre en el cerebro: Durante la infancia y adolescencia, el cerebro neurotípico elimina alrededor del 50 % de sus conexiones neuronales (un proceso llamado poda sináptica) para ahorrar energía y quedarse solo con "resúmenes generales". En el cerebro autista, esa poda ocurre en mucha menor medida, dejando una red hiperconectada de detalles.
+• Cómo lo vives sin notarlo: Por eso puedes recordar conversaciones literales, fechas, detalles visuales de una escena o cientos de datos técnicos con una nitidez fotográfica que a un neurotípico le resulta imposible. Tu cerebro no "resume" la realidad; guarda el archivo original sin comprimir.
+
+2. El fenómeno del "Valle Inquietante Social" (Thin-Slice Judgments)
+
+• Qué ocurre en la interacción: Estudios de psicología experimental demuestran que los neurotípicos forman un juicio subconsciente sobre una persona en los primeros 3 a 5 segundos basándose en microexpresiones faciales, cadencia de voz y postura. Como tu repertorio de gestos y contacto visual es distinto (Criterio A de tu informe), el cerebro neurotípico detecta una "diferencia" automática antes siquiera de escuchar lo que dices.
+• Por qué conviene saberlo: Muchas veces el rechazo inicial o las miradas raras en lugares nuevos no tienen nada que ver con algo que hayas hecho mal; es simplemente el sesgo automático de los otros al notar que no sigues su coreografía no verbal. Saberlo te quita cualquier peso de encima.
+
+3. La "Inercia Autista" (Dificultad para arrancar y dificultad para frenar)
+
+• Qué ocurre en la función ejecutiva: En el espectro autista, el sistema de transición entre tareas tiene alta fricción: cuesta mucho esfuerzo mental arrancar una actividad cuando hay ruido o cansancio, pero una vez que entras en un interés especial o en una investigación, cuesta muchísimo detenerte (monotropismo).
+• Cómo aprovecharlo: Si algún día te cuesta empezar algo pendiente, no te juzgues por "pereza": es solo fricción de arranque. Basta con dividir el inicio en un micro-paso de 2 minutos (como abrir una sola pestaña o escribir tres líneas) para que tu motor de hiperfoco tome el control solo.
