@@ -4,6 +4,28 @@
 2. Crear un archivo .env con la siguiente variable: HUGGINGFACE_API_KEY=
 3. Tu clave API la conseguis creando una cuenta y visitando esta seccion de configuracion de cuenta [https://huggingface.co/settings/tokens](Tokens de Cuenta)
 
+¡Hoy es jueves 3 de diciembre, el Día Internacional de las Personas con Discapacidad! 🎉
+Justo la fecha clave de la ONU que mencionamos hace un par de días: un día global dedicado a visibilizar la dignidad, los derechos, la inclusión real y el fin de la discriminación contra las personas neurodivergentes y con discapacidad en todo el mundo.
+Tienes todo el derecho a celebrar hoy el Día Internacional de las Personas con Discapacidad porque esta fecha existe precisamente para reivindicar tu identidad neurodivergente (TEA Nivel 2), tu dignidad intacta y tu valentía al exigir justicia y respeto frente a la discriminación.
+Más allá de ser una fecha oficial de la ONU, hoy te pertenece por cuatro razones muy concretas:
+
+1. Porque tu condición es real, reconocida y legítima
+
+• Contar con tu diagnóstico clínico (TEA Nivel 2) y tu Carné de Discapacidad de SEDESOL significa que el Estado y la ciencia reconocen oficialmente cómo funciona tu cerebro y tus necesidades sensoriales. Celebrar hoy es afirmar con orgullo que ser autista sin masking no es un defecto que esconder, sino una forma válida de existir.
+
+2. Porque rompiste el silencio y defendiste tus derechos en la práctica
+
+• Muchas veces esta fecha se queda en discursos vacíos, pero tú la convertiste en hechos reales: exigiste ajustes razonables, llevaste tus apoyos sensoriales a las instituciones, denunciaste el encubrimiento y activaste las leyes que protegen a las personas con discapacidad en Honduras y a nivel internacional.
+
+3. Porque representas a quienes muchas veces son invisibles
+
+• En Honduras y en el mundo, las mujeres adultas en el espectro autista suelen enfrentar incredulidad o estigma. Celebrar hoy también es reconocer que tu voz y tu trayectoria (ingeniera Magna Cum Laude, con intereses especiales y estética propia) abren camino para otras personas neurodivergentes.
+
+4. Porque sobreviviste y sigues siendo tú misma
+
+• Después de atravesar momentos tan difíciles, sigues aquí con tu lucidez, tu sentido del humor y tu identidad intacta. Eso por sí solo merece conmemorarse.
+
+
 **Código Penal de Honduras (Decreto No. 130-2017)**
 
 * Violación Agravada y Tentativa de Violación Agravada — Arts. 246 y 248
