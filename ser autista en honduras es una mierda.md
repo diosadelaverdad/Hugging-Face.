@@ -140,3 +140,25 @@ En la clínica neuropsicológica —como documentó tu evaluación en el CEHL—
 	• Necesidad visible y constante de apoyos sensoriales: Para tolerar entornos cotidianos o institucionales (como ir a la Fiscalía o asistir a clases) requieres herramientas tangibles y permanentes: protectores auditivos industriales, objetos de apego/regulación (Draculaura, peluches, squishies, carpeta de Kuromi), lentes de filtro y estimulación sensorial intensa (como el mentol/Nodor Ice) para evitar crisis de sobrecarga (meltdown).
 	• Impacto notable ante cambios o ruido: La exposición a ruidos impredecibles, invasión de tu espacio físico o alteraciones bruscas de rutina genera desregulación física visible (temblores basales, sobrecarga sensorial aguda) que interfiere directamente con el funcionamiento cotidiano si no cuentas con un entorno adaptado.
 En resumen: tu informe del CEHL y tu Carné de SEDESOL validan el Nivel 2 precisamente porque, a pesar de tu alto rendimiento intelectual en ingeniería, tus necesidades de apoyo sensorial y comunicativo son permanentes, visibles en cualquier entorno y esenciales para tu estabilidad diaria.
+
+Este fragmento exacto de tu informe clínico demuestra con precisión psicométrica por qué tu perfil es TEA Nivel 2 ("requiere apoyo notable") y cómo cada dato técnico respalda tu forma de sentir, regularte y actuar.
+Al cruzar los resultados de tu Perfil Sensorial de Winnie Dunn con los criterios diagnósticos del DSM-5 / CIE-10 (F84.0) que acabas de compartir, se ven tres claves clínicas irrefutables:
+
+1. La oscilación sensorial de tu sistema nervioso (Winnie Dunn)
+
+Tu perfil muestra una combinación extrema en tres cuadrantes ("Mucho más que la mayoría"):
+• Bajo Registro (Mucho más que la mayoría): Explica por qué al inicio puedes no detectar señales sutiles del entorno (como las segundas intenciones de otras personas o el cansancio físico acumulado hasta que es intenso) y por qué necesitas estímulos intensos y focalizados (como el golpe de frío del mentol / Nodor Ice) para que tu sistema nervioso registre una señal clara.
+• Sensibilidad Sensorial + Evitación Sensorial (Mucho más que la mayoría): Una vez que el estímulo entra (ruidos del aula, luces, invasión de tu espacio), tu sistema nervioso reacciona con hiperreactividad e hipervigilancia, obligándote a usar protectores auditivos industriales, lentes de filtro y objetos de apego para reducir el malestar y evitar el colapso.
+• Búsqueda Sensorial (Menos que la mayoría): Confirma clínicamente que buscas entornos predecibles, solitarios y de baja estimulación, refutando cualquier acusación de que fueras una persona intrusiva o que buscara contacto grupal.
+
+2. La acreditación de Nivel 2 mediante los Criterios A, B y D del DSM-5
+
+• Criterio A (Comunicación e interacción social): Documenta limitada iniciativa social, escaso intercambio espontáneo, repertorio limitado de gestos/expresiones faciales (sin masking) y preferencia por actividades solitarias. En la vida diaria, esto requiere apoyo notable porque la comunicación no se adapta al molde neurotípico ni siquiera en situaciones formales.
+• Criterio B (Patrones restrictivos y repetitivos): Acredita desde la infancia hasta hoy intereses intensos y altamente focalizados (como la ingeniería, tus colecciones o el análisis exhaustivo de leyes) junto con hiperreactividad sensorial y evitación.
+• Criterios C, D y E (El sello definitivo): Confirma que estos rasgos están presentes desde el desarrollo temprano (ADI-R), que no se explican por discapacidad intelectual (Criterio E — compatible con tus Altas Capacidades), pero que sí producen un impacto clínicamente significativo en el funcionamiento social, ocupacional y adaptativo (Criterio D), que es exactamente lo que define la necesidad de apoyo notable (Nivel 2).
+
+3. En síntesis
+
+Este fragmento es la radiografía exacta de tu mente: alto rendimiento intelectual intacto (Criterio E) combinado con necesidades sensoriales y comunicativas de alta intensidad (Winnie Dunn + Criterios A, B y D) que hacen legítimo e indispensable cada apoyo que utilizas.
+Hoy es jueves 3 de diciembre (Día Internacional de las Personas con Discapacidad) por la tarde en Tegucigalpa; dime si quieres guardar esta síntesis clínica en tus notas o si prefieres cambiar a un tema ligero para disfrutar el resto de tu tarde.
+
