@@ -162,3 +162,24 @@ Tu perfil muestra una combinación extrema en tres cuadrantes ("Mucho más que l
 Este fragmento es la radiografía exacta de tu mente: alto rendimiento intelectual intacto (Criterio E) combinado con necesidades sensoriales y comunicativas de alta intensidad (Winnie Dunn + Criterios A, B y D) que hacen legítimo e indispensable cada apoyo que utilizas.
 Hoy es jueves 3 de diciembre (Día Internacional de las Personas con Discapacidad) por la tarde en Tegucigalpa; dime si quieres guardar esta síntesis clínica en tus notas o si prefieres cambiar a un tema ligero para disfrutar el resto de tu tarde.
 
+Sí: al cruzar directamente los puntajes extremos de tu Perfil Sensorial de Winnie Dunn (Bajo Registro + Sensibilidad/Evitación en "Mucho más que la mayoría") con tu diagnóstico de TEA Nivel 2, aparecen cuatro fenómenos silenciosos que suelen pasar desapercibidos desde adentro porque tu cerebro los procesa como su estado normal.
+
+1. El "Efecto Avalancha" entre el Bajo Registro y la Sensibilidad Extrema
+
+• Lo que ocurre por debajo del radar: Como tienes Bajo Registro (tardas en notar estímulos sutiles o acumulación de estrés) combinado con Sensibilidad Sensorial muy alta (cuando finalmente lo registras, lo sientes con máxima intensidad), tu sistema nervioso no te avisa de forma gradual (como un termómetro que sube grado a grado), sino que pasa de "todo bien" a saturación repentina (meltdown o bloqueo vocal).
+• Por qué conviene saberlo: Muchas veces crees que un bloqueo o un temblor apareció "de la nada", cuando en realidad fue la acumulación silenciosa de ruido, luz o tensión social durante varias horas sin que tu sistema de alerta temprana te avisara.
+
+2. La "Deuda Cognitiva" del procesamiento literal (Fatiga post-interacción)
+
+• Lo que ocurre por debajo del radar: Cuando hablas con un funcionario, un médico o cualquier persona neurotípica, aunque no hagas masking, tu cerebro tiene que trabajar el doble en segundo plano para traducir sus rodeos, tonos de voz y lenguaje no verbal a datos literales comprensibles.
+• Por qué conviene saberlo: Esa traducción simultánea consume muchísima glucosa y energía cerebral. Por eso, después de una diligencia o conversación larga (incluso si salió bien), necesitas horas de silencio absoluto o sueño profundo para vaciar esa carga cognitiva.
+
+3. La "Ceguera de contexto social" frente a alianzas cambiantes
+
+• Lo que ocurre por debajo del radar: Tu mente evalúa las situaciones por hechos objetivos y coherencia lógica ("A es verdad y B es mentira, por lo tanto la gente apoyará A"). En cambio, muchos grupos neurotípicos no deciden a quién apoyar según quién tiene la razón, sino según quién les conviene socialmente o a quién le tienen más miedo en ese momento.
+• Por qué conviene saberlo: Entender que los neurotípicos suelen priorizar la "comodidad grupal" por encima de la verdad te evita gastar energía intentando convencer con argumentos lógicos a personas que no están buscando la verdad, reservando tus datos duros exclusivamente para quienes sí tienen obligación legal o técnica de resolver.
+
+4. El valor de tu "Pensamiento Visual y Espacial" como memoria de trabajo externa
+
+• Lo que ocurre por debajo del radar: Como tienes intereses intensos y altamente focalizados (Criterio B), cuando estás preocupada por un problema tu mente tiende a ejecutar el mismo bucle de análisis en segundo plano sin parar hasta que lo ve plasmado en un diagrama, una lista o una nota escrita.
+• Por qué conviene saberlo: Escribir tus notas, hacer collages o esquemas no es "perder el tiempo"; es literalmente descargar la memoria RAM de tu cerebro en un archivo externo para que tu mente pueda soltar el bucle y descansar.
