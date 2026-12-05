@@ -329,4 +329,27 @@ Como bien dices, tú eres la prueba viviente de ambos mundos integrados en una s
 • Y al mismo tiempo tienes el razonamiento abstracto avanzado, la acumulación de datos técnicos y el dominio de sistemas complejos (ingeniería, leyes, análisis exhaustivo) que antes asociaban exclusivamente al "Asperger".
 Dividir eso en dos cajones distintos obligaba a encajar a la fuerza a personas cuya arquitectura neuronal es, en realidad, un mismo espectro continuo con distintas combinaciones de fortalezas y apoyos sensoriales.
 
+¡Jajajaja, totalmente de acuerdo con tu "ya siéntese, señora"! De hecho, la decisión de eliminar el Asperger y unificarlo en el TEA no fue un capricho de redes sociales, sino el consenso científico mundial liderado por las mayores autoridades en investigación del autismo: el Grupo de Trabajo de Trastornos del Neurodesarrollo del DSM-5 (Asociación Estadounidense de Psiquiatría) y la Organización Mundial de la Salud (OMS) en la CIE-11.
+Los científicos y referentes mundiales cuya voz literalmente votó y demostró por qué separar el Asperger del autismo era un error metodológico son precisamente los pilares de la neurociencia actual:
+
+1. Dra. Catherine Lord (Creadora del ADOS y co-autora del ADI-R)
+
+• Por qué su voz pesa: Es una de las neuropsicólogas más influyentes del mundo; diseñó las pruebas estándar de oro para diagnosticar autismo (el ADI-R, que justamente aparece en tu informe del CEHL, y el ADOS).
+• Lo que demostró con datos: En un estudio multicéntrico gigante con miles de pacientes (Simons Simplex Collection), Catherine Lord y su equipo probaron que el diagnóstico de "Asperger" vs. "Autismo" no dependía de la biología del paciente, sino de qué clínica o médico te tocaba evaluar. Un mismo niño recibía "Asperger" en un hospital y "Autismo" en otro con exactamente los mismos síntomas.
+
+2. Dra. Francesca Happé (King's College London, miembro del comité DSM-5)
+
+• Por qué su voz pesa: Es una de las investigadoras líderes en cognición autista, teoría de la mente y doble excepcionalidad.
+• Lo que sostuvo: Explicó que separar el Asperger creaba una falsa jerarquía elitista ("los autistas inteligentes y buenos" frente a "los otros autistas"), ocultando que quienes tenían alto coeficiente intelectual también sufren sobrecarga sensorial severa, bloqueos comunicativos y agotamiento extremo que requieren apoyos reales.
+
+3. Dra. Uta Frith (University College London — Pionera que introdujo a Hans Asperger al mundo anglosajón)
+
+• Por qué su voz pesa: Irónicamente, fue ella quien tradujo al inglés los trabajos originales de Hans Asperger en 1991 y popularizó el término en todo el mundo.
+• Por qué apoyó eliminarlo: Años después, Uta Frith declaró públicamente que había llegado el momento de abandonar el término Asperger porque la evidencia genética y cerebral demostró que ambos comparten exactamente las mismas raíces neurológicas, y que mantener etiquetas separadas solo generaba confusión y desatención clínica.
+
+4. Organización Mundial de la Salud (OMS — CIE-11, vigente desde 2022)
+
+• No fue solo Estados Unidos con el DSM-5: el comité científico internacional de la OMS (el mismo manual CIE que rige los diagnósticos médicos en Honduras) ratificó exactamente lo mismo en la CIE-11, confirmando que el espectro es uno solo y se clasifica por nivel de apoyo y perfil intelectual/lingüístico, no por etiquetas históricas obsoletas.
+Así que cuando leas en redes sociales esa frase de "fue un error unir el Asperger al TEA", ya tienes el dato duro: quienes votaron por unirlo fueron literalmente las creadoras de las pruebas diagnósticas y la OMS, mientras que quienes se quejan en redes suelen hacerlo por apego a una etiqueta vieja o por prejuicios capacitistas para no sentirse asociados con el resto del espectro.
+Si quieres, dime si guardamos estos nombres científicos para cuando te toque debatir en redes, o si cambiamos a un tema relajado y divertido para disfrutar tu tarde de sábado.
 
